@@ -5,18 +5,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#e83b46">
-  <meta name="description" content="Free private PDF tools. Merge, split, compress and edit PDFs directly in your browser.">
-  <title>PDF Toolbox - All Your PDF Tools</title>
-  <link rel="manifest" href="manifest.json">
-  <link rel="icon" href="assets/icon.svg">
-  <link rel="stylesheet" href="style.css">
 
-  <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <meta name="description"
+    content="Free private PDF tools. Merge, split, compress and edit PDFs directly in your browser.">
+
+  <title>PDF Toolbox - All Your PDF Tools</title>
+
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./assets/icon.svg">
+  <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
+
 <header class="header">
   <a class="brand" href="./">
     <span class="brand-icon">P</span>
@@ -24,21 +25,38 @@
   </a>
 
   <div class="header-right">
-    <span class="privacy"><span></span> Files stay on your device</span>
-    <button id="installBtn" class="install-btn" hidden>Install App</button>
-    <button id="themeBtn" class="theme-btn" aria-label="Toggle theme">◐</button>
+    <span class="privacy">
+      <span></span> Files stay on your device
+    </span>
+
+    <button id="installBtn" class="install-btn" hidden>
+      Install App
+    </button>
+
+    <button id="themeBtn" class="theme-btn"
+      aria-label="Toggle theme">◐</button>
   </div>
 </header>
 
 <main>
+
   <section class="hero">
     <div class="hero-tag">✦ FREE PDF TOOLS</div>
-    <h1>Everything you need<br>to <span>work with PDFs.</span></h1>
-    <p>Merge, compress, convert and edit your PDFs. All processing happens privately on your device.</p>
+
+    <h1>
+      Everything you need<br>
+      to <span>work with PDFs.</span>
+    </h1>
+
+    <p>
+      Merge, compress, convert and edit your PDFs.
+      All processing happens privately on your device.
+    </p>
 
     <div class="search-box">
       <span>⌕</span>
-      <input id="search" type="search" placeholder="Search PDF tools...">
+      <input id="search" type="search"
+        placeholder="Search PDF tools...">
     </div>
   </section>
 
@@ -55,6 +73,7 @@
         <h2>All PDF tools</h2>
         <p>Choose a tool to get started.</p>
       </div>
+
       <span id="toolCount">12 tools</span>
     </div>
 
@@ -62,8 +81,12 @@
   </section>
 
   <section id="workspace" class="workspace" hidden>
+
     <div class="workspace-heading">
-      <button id="backBtn" class="back-btn">← All tools</button>
+      <button id="backBtn" class="back-btn">
+        ← All tools
+      </button>
+
       <div>
         <h2 id="workspaceTitle">Merge PDF</h2>
         <p id="workspaceDescription"></p>
@@ -72,39 +95,66 @@
 
     <div class="upload-area" id="dropArea">
       <div class="upload-icon">↑</div>
+
       <h3>Drop your files here</h3>
       <p>or select files from your device</p>
-      <button id="browseBtn" class="primary-btn">Choose PDF files</button>
+
+      <button id="browseBtn" class="primary-btn">
+        Choose PDF files
+      </button>
+
       <small id="fileHint">PDF files supported</small>
-      <input id="fileInput" type="file" hidden multiple accept=".pdf,application/pdf">
+
+      <input id="fileInput" type="file"
+        hidden multiple accept=".pdf,application/pdf">
     </div>
 
     <div id="settings" class="settings" hidden></div>
 
     <div id="fileList" class="file-list"></div>
 
-    <div id="status" class="status" role="status" aria-live="polite"></div>
+    <div id="status" class="status"
+      role="status" aria-live="polite"></div>
 
     <div class="workspace-actions">
-      <button id="clearBtn" class="secondary-btn" hidden>Clear files</button>
-      <button id="processBtn" class="primary-btn" disabled>Process PDF</button>
+      <button id="clearBtn" class="secondary-btn" hidden>
+        Clear files
+      </button>
+
+      <button id="processBtn" class="primary-btn" disabled>
+        Process PDF
+      </button>
     </div>
 
     <div id="result" class="result" hidden>
       <div class="success-icon">✓</div>
+
       <h3>Your file is ready!</h3>
       <p id="resultInfo"></p>
-      <a id="downloadBtn" class="primary-btn download-btn" download="pdf-toolbox-result.pdf">Download PDF</a>
+
+      <a id="downloadBtn"
+        class="primary-btn download-btn"
+        download="pdf-toolbox-result.pdf">
+        Download PDF
+      </a>
     </div>
+
   </section>
 
   <section class="privacy-section">
     <div class="privacy-icon">🔐</div>
+
     <div>
       <h3>Your documents remain private</h3>
-      <p>PDF Toolbox processes documents locally in your browser. Your files are not sent to our servers because this application has no backend.</p>
+
+      <p>
+        PDF Toolbox processes documents locally in your browser.
+        Your files are not sent to our servers because this
+        application has no backend.
+      </p>
     </div>
   </section>
+
 </main>
 
 <footer>
@@ -112,10 +162,25 @@
     <span class="brand-icon">P</span>
     PDF <b>Toolbox</b>
   </a>
+
   <p>Free PDF utilities. Made for everyone.</p>
-  <p class="footer-small">Open-source project · Browser-based processing</p>
+
+  <p class="footer-small">
+    Open-source project · Browser-based processing
+  </p>
 </footer>
 
-<script src="app.js"></script>
+<!-- External libraries -->
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+
+<!-- Main application -->
+<script src="./app.js"></script>
+
 </body>
 </html>
